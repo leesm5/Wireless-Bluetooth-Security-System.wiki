@@ -1,5 +1,5 @@
-### Arduino Uno ~ $25
-The Arduino Uno is a low cost microprocessor that has many libraries that can be accessed. It is a good place to start for new programmers. It is recommended to be purchased from arduino's official website to be certain it is genuine. It can be powered by an AC-to-DC adapter or battery. There are 14 digital input/output pins, in this project 5 are utilized. It has a 16MHz clock speed which is more than sufficient for a small project like this.
+### 2x Arduino Uno ~ $25
+The Arduino Uno is a low cost microprocessor that has many libraries that can be accessed. It is a good place to start for new programmers. It is recommended to be purchased from arduino's official website to be certain it is genuine. Two were used in this project. A smaller arduino could have been used however two unos were already owned. They can be powered by an AC-to-DC adapter or battery. There are 14 digital input/output pins, in this project XXXX are utilized. It has a 16MHz clock speed which is more than sufficient for a small project like this.
 
 ![](http://robotechshop.com/wp-content/uploads/2015/12/arduino_uno_large-comp.jpg)
 
