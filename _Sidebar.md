@@ -1,6 +1,6 @@
 [Home](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki)
 
-[Items Used](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/Items-Used)
+[Items Used](https://github.com/leesm5/Wireless-Bluetooth-Security-System/wiki/Items-Used)
 
 [How To Build and Code](https://github.com/leesm5/Arduino-PIR-Motion-Detector/wiki/How-To-Build-and-Code)
 
