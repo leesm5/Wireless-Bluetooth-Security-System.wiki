@@ -136,9 +136,10 @@ The red LED is in PIN 12.
 
 The piezo buzzer is in PIN 8.
 
-
-
 ![Receiver Circuit](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/07/433mhz_arduino_receiver_circuit.jpg).
+
+![Receiver Circuit 2](https://github.com/leesm5/Wireless-Bluetooth-Security-System/blob/master/receiver_circuit.png).
+
 
 ### Receiver Code
 
