@@ -2,7 +2,7 @@
 
 ### Transmitter Circuit
 
-![Transmitter Circuit](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/07/433mhz_arduino_transmitter_circuit.jpg).
+
 
 The transmitter circuit includes the pir motion detector, the rf transmitter and an led.
 
@@ -12,6 +12,11 @@ The rf transmitter is in pin 12 as this is the default for the rh_ask library.
 
 The led is in pin 13. This can really go in any pin as long as it is changed in the code.
 
+The circuit diagrams below shows how to wire these elements of the transmitter circuit.
+
+![Transmitter Circuit](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/07/433mhz_arduino_transmitter_circuit.jpg).
+
+![Transmitter Circuit 2](https://github.com/leesm5/Wireless-Bluetooth-Security-System/blob/master/transmitter_circuit.png).
 
 
 ### Transmitter Code
