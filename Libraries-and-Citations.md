@@ -4,7 +4,8 @@ RadioHead: RH_ASK was used to send a signal from the transmission arduino and to
 
 http://www.airspayce.com/mikem/arduino/RadioHead/classRH__ASK.html
 
-### Code Adapted from https://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/ for Receiver
+Below is the code from https://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/ for Receiver. This code was adapted for my program and is the basis of receiving and reading a message.
+
     #include <RH_ASK.h>
     #include <SPI.h> // Not actualy used but needed to compile
     
