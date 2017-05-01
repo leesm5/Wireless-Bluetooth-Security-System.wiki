@@ -4,6 +4,33 @@ RadioHead: RH_ASK was used to send a signal from the transmission arduino and to
 
 http://www.airspayce.com/mikem/arduino/RadioHead/classRH__ASK.html
 
+### Code Adapted from https://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/ for Receiver
+    #include <RH_ASK.h>
+    #include <SPI.h> // Not actualy used but needed to compile
+    
+    RH_ASK driver;
+    
+    void setup()
+    {
+        Serial.begin(9600); // Debugging only
+        if (!driver.init())
+             Serial.println("init failed");
+    }
+    
+    void loop()
+    {
+        uint8_t buf[12];
+        uint8_t buflen = sizeof(buf);
+        if (driver.recv(buf, &buflen)) // Non-blocking
+        {
+          int i;
+          // Message with a good checksum received, dump it.
+          Serial.print("Message: ");
+          Serial.println((char*)buf);         
+        }
+    }
+
+
 
 ## Citations
 ### Timer
