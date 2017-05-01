@@ -9,3 +9,5 @@
 [Known Issues](https://github.com/leesm5/Wireless-Bluetooth-Security-System/wiki/Known-Issues)
 
 [Libraries and Citations](https://github.com/leesm5/Wireless-Bluetooth-Security-System/wiki/Libraries-and-Citations)
+
+[Technical Documents](https://github.com/leesm5/Wireless-Bluetooth-Security-System/wiki/Technical-Documents)
