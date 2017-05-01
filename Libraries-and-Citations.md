@@ -11,7 +11,7 @@ Download Link: http://www.airspayce.com/mikem/arduino/RadioHead/RadioHead-1.41.z
 
 ## Citations
 
-### Transmission Code
+### Transmission Code and Circuit Diagram
 This code was used to handle the transmission of the message. In my program it was modified to send a one character message. It is from https://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/
     #include <RH_ASK.h>
     #include <SPI.h> // Not actually used but needed to compile
@@ -33,7 +33,7 @@ This code was used to handle the transmission of the message. In my program it w
         delay(1000);
     }
 
-### Receiver Code
+### Receiver Code and Circuit Diagram
 Below is the code from https://randomnerdtutorials.com/rf-433mhz-transmitter-receiver-module-with-arduino/ for Receiver. This code was adapted for my program and is the basis of receiving and reading a message.
 
     #include <RH_ASK.h>
