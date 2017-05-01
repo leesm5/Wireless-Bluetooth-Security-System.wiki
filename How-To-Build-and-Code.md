@@ -4,13 +4,13 @@
 
 
 
-The transmitter circuit includes the pir motion detector, the rf transmitter and an led.
+The transmitter circuit includes the PIR Motion Detector, the RF Transmitter and a green Led.
 
-PIR is in pin 2. This must be used because an interrupt reads the PIR and only works on pins 2 and 3 are interrupt pins on the arduino uno. 
+PIR is in PIN 2. This must be used because an interrupt reads the PIR and only works on pins 2 and 3 are interrupt pins on the arduino uno. 
 
-The rf transmitter is in pin 12 as this is the default for the rh_ask library.
+The RF Transmitter is in PIN 12 as this is the default for the rh_ask library.
 
-The led is in pin 13. This can really go in any pin as long as it is changed in the code.
+The green LED is in PIN 13. This can really go in any pin as long as it is changed in the code.
 
 The circuit diagrams below shows how to wire these elements of the transmitter circuit.
 
@@ -125,6 +125,18 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
 ## Receiver
 
 ### Receiver Circuit
+
+The receiver circuit consists of the RF Receiver, a yellow LED, a red LED and a piezo buzzer.
+
+The RF Receiver is in PIN 11 as this is the default pin in the rh_ask library.
+
+The yellow LED is in PIN 13.
+
+The red LED is in PIN 12.
+
+The piezo buzzer is in PIN 8.
+
+
 
 ![Receiver Circuit](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/07/433mhz_arduino_receiver_circuit.jpg).
 
