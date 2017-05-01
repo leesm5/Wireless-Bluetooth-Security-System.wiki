@@ -3,6 +3,10 @@ The Arduino Uno is a low cost microprocessor that has many libraries that can be
 
 ![](http://robotechshop.com/wp-content/uploads/2015/12/arduino_uno_large-comp.jpg)
 
+### 433 MHz RF Transmitter and Receiver ~$4
+Allows wireless communication between microcontrollers. Both require 3V - 12V with more voltage increasing the range. The arduino 5V port works for these devices. An antenna can be added to the transmitter to increase the range. The range at 5V for this product is tested to be ~6 meters.
+
+![](![](http://robotechshop.com/wp-content/uploads/2015/12/arduino_uno_large-comp.jpg))
 
 ### HC-SR501 PIR Motion Detector ~ $8
 The HC-SR501 is a low cost passive infrared motion detector. It detects changes in infrared light and outputs high if motion has been detected. A range of 3-7 meters can be adjusted and is suitable for many projects. There are only three pins that need to be wired. They are power, output, and ground. The power connects the 5V supply on the Arduino Uno, the Output connects to a Digital Input, and the ground connects to GND. This device also features sensitivity adjust that changes between 3-5 meters and time delay adjust, which changes how long after detection that the device will start to detect motion again. 
