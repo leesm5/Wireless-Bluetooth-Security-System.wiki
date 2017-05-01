@@ -7,7 +7,9 @@
 The transmitter circuit includes the pir motion detector, the rf transmitter and an led.
 
 PIR is in pin 2. This must be used because an interrupt reads the PIR and only works on pins 2 and 3 are interrupt pins on the arduino uno. 
+
 The rf transmitter is in pin 12 as this is the default for the rh_ask library.
+
 The led is in pin 13. This can really go in any pin as long as it is changed in the code.
 
 
