@@ -7,3 +7,4 @@ For my final in ECE 387 Embedded Systems Design, I set out to improve the motion
 
 ## Summary of Results
 
+Overall, the project was successful. The transmitter arduino detects motion using the PIR Motion Detector. When this happens a timer starts and counts how long motion is detected. Based on this time a message is sent to the receiving arduino. This arduino reads the message and enters a state based on the message. The states set off different leds and a buzzer. All of my goals for the project were achieved. It is a cool tech demo but in reality will not do much to deter criminals. If a louder speaker or a floodlight were implemented, this could be a practical security system.
