@@ -6,6 +6,9 @@ The PIR has a knob that determines how long it will output high after motion has
 
 This could be done by editing one line.
 Original:    
-     t = millis() - previousmillis; 
+
+        t = millis() - previousmillis; 
+
 New:         
-     t = millis() - previousmillis - 3000; //3000 corresponds to the 3 second of high output after motion stops
+
+        t = millis() - previousmillis - 3000; //3000 corresponds to the 3 second of high output after motion stops
