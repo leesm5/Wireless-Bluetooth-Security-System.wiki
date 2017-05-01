@@ -20,7 +20,7 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
 
 
 ### Transmitter Code
-    #include <RH_ASK.h>
+        #include <RH_ASK.h> //library needed for transmission
     #include <SPI.h> // Not actually used but needed to compile
     
     RH_ASK driver;
@@ -29,9 +29,9 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
     const int led_pin = 13;
     const int pir = 2;
     int val;
-    int t = 0;
     static int state = 0;
-    int previousmillis;
+    long t = 0; //long to prevent overflow
+    long previousmillis;
     
     
     
@@ -39,11 +39,11 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
     {
       pinMode(led_pin, OUTPUT);
       pinMode(pir, INPUT);
-      Serial.begin(9600);   // Debugging only
+      Serial.begin(9600); 
       if (!driver.init())
         Serial.println("init failed");
     
-      //0 means 2 pin, 1 means 3 pin
+      //0 means PIN 2, 1 means PIN 3
       attachInterrupt(0, pir_detect, CHANGE);
     }
     
@@ -53,30 +53,25 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
       switch (state) {
     
         case 0:
-          //Serial.println("0");
           break;
     
     
         case 1:
-          //Serial.println("1");
           while (val == 1) { //while the pir detects motion
             t = millis() - previousmillis; //t = time in milli seconds
             digitalWrite(led_pin, 1); //turn on led
-            //Serial.println(t);
+            Serial.println(t);
           }
           state = 2; //when motion ends, go to state 2
     
         case 2:
-          //Serial.println("2");
           digitalWrite(led_pin, 0); //turn off led
     
           //The total time pir detector detects motion determines case
           if (t > 0 && t < 5000 ) {  //t = 0s to t = 5s
             Serial.println(t);
-            t = 0;
+            t = 0; //reset t
             const char *msg = "1"; //message to be sent
-    
-            //Serial.println(*msg);
             driver.send((uint8_t *)msg, strlen(msg)); //send the message
             driver.waitPacketSent();
             delay(1000); //wait to make sure complete message transmitted
@@ -86,10 +81,8 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
     
           else if (t >= 5000 && t < 15000) { //t = 5s to t = 15s
             Serial.println(t);
-            t = 0;
+            t = 0; //reset t
             const char *msg = "2"; //message to be sent
-    
-            //Serial.println(*msg);
             driver.send((uint8_t *)msg, strlen(msg));
             driver.waitPacketSent();
             delay(1000);
@@ -98,10 +91,8 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
     
           else if (t >= 15000) {  //t > 15s
             Serial.println(t);
-            t = 0;
+            t = 0; //reset t
             const char *msg = "3"; //message to be sent
-    
-            //Serial.println(*msg);
             driver.send((uint8_t *)msg, strlen(msg));
             driver.waitPacketSent();
             delay(1000);
@@ -117,7 +108,7 @@ The circuit diagrams below shows how to wire these elements of the transmitter c
     
     //interupt intervenes when motion is detected
     void pir_detect() {
-      val = digitalRead(pir);
+      val = digitalRead(pir); //reads pir motion detector
       previousmillis = millis();  //resets the timer
       state = val;
     }
@@ -143,7 +134,7 @@ The piezo buzzer is in PIN 8.
 
 ### Receiver Code
 
-    #include <RH_ASK.h>
+        #include <RH_ASK.h> //library needed for transmission
     #include <SPI.h> // Not actualy used but needed to compile
     
     RH_ASK driver;
@@ -156,7 +147,7 @@ The piezo buzzer is in PIN 8.
     void setup()
     {
       pinMode(yellow_led, OUTPUT);
-      Serial.begin(9600); // Debugging only
+      Serial.begin(9600);
       if (!driver.init())
         Serial.println("init failed");
     
@@ -176,16 +167,11 @@ The piezo buzzer is in PIN 8.
       switch (state)
       {
         case 0:
-          //Serial.println("State 0");
-          buf[0] = '0';
+          buf[0] = '0'; //reset the buf to 0
           
           //if a message is recieved
-          if (driver.recv(buf, &buflen)) // Non-blocking
+          if (driver.recv(buf, &buflen))
           {
-            //int i;
-            //Serial.println((char*)buf);
-            //Serial.println(buf[0]);
-    
             //choose a state based on recieved message
             if (buf[0] == '1') {
               state = 1;
